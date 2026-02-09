@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEI Connect México | Consultoría en Mercadotecnia, Diseño y Soporte Tecnológico</title>
+  <meta name="description" content="SEI Connect México ayuda a micro y pequeñas empresas a atraer clientes mediante mercadotecnia estratégica, diseño profesional y optimización tecnológica." />
+  <meta name="keywords" content="consultor de marketing, mercadotecnia para micro negocios, diseño gráfico México, soporte técnico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1020;--bg2:#111833;--text:#e6e9f2;--accent:#22c55e;--card:#0f1530}
+    body.light{--bg:#f7f9fc;--bg2:#ffffff;--text:#0b1020;--accent:#16a34a;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Inter',Arial;background:var(--bg);color:var(--text)}
+    header{padding:56px 20px;text-align:center;background:linear-gradient(135deg,var(--bg2),#1e3a8a)}
+    h1{margin:0;font-weight:800}
+    nav{position:sticky;top:0;background:var(--bg2);padding:10px;text-align:center}
+    nav a{color:var(--accent);margin:0 12px;text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:auto;padding:40px 20px}
+    h2{color:var(--accent)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 10px 20px rgba(0,0,0,.15)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .btn{background:var(--accent);color:#fff;border:none;border-radius:999px;padding:12px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+    .portfolio img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+    .whatsapp{position:fixed;left:14px;bottom:14px}
+    footer{background:var(--bg2);text-align:center;padding:20px;font-size:.9rem}
+  </style>
+</head>
+<body>
+<header>
+  <h1>SEI Connect México</h1>
+  <p>Consultoría práctica para que tu micro negocio atraiga más clientes</p>
+  <div class="cta">
+    <a class="btn" href="#contacto">Solicitar diagnóstico gratuito</a>
+    <a class="btn" href="https://wa.me/525591010501?text=Hola%20quiero%20informes%20de%20SEI%20Connect%20México" target="_blank">WhatsApp directo</a>
+  </div>
+</header>
+<nav>
+  <a href="#servicios">Servicios</a>
+  <a href="#beneficios">Cómo te ayudo</a>
+  <a href="#portafolio">Portafolio</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="servicios" class="container">
+  <h2>Servicios orientados a resultados</h2>
+  <div class="grid">
+    <div class="card"><h3>Marketing para Micro Negocios</h3><p>Estrategias de bajo costo para generar prospectos locales y mejorar posicionamiento.</p></div>
+    <div class="card"><h3>Diseño que vende</h3><p>Identidad, flyers, redes sociales y preparación profesional para impresión.</p></div>
+    <div class="card"><h3>Optimización Tecnológica</h3><p>Equipos rápidos, sistemas estables y presencia digital funcional.</p></div>
+  </div>
+</section>
+
+<section id="beneficios" class="container">
+  <h2>¿Qué obtiene tu negocio?</h2>
+  <div class="grid">
+    <div class="card"><strong>Más clientes potenciales</strong><p>Embudo básico de captación con formulario y WhatsApp.</p></div>
+    <div class="card"><strong>Imagen profesional</strong><p>Coherencia visual y mensajes claros de valor.</p></div>
+    <div class="card"><strong>Acompañamiento directo</strong><p>Asesoría personalizada basada en experiencia real.</p></div>
+  </div>
+</section>
+
+<section id="portafolio" class="container">
+  <h2>Portafolio</h2>
+  <div class="grid portfolio">
+    <div class="card"><img src="https://picsum.photos/seed/p1/600/400" alt="Marca"/><p>Rediseño de marca para comercio local.</p></div>
+    <div class="card"><img src="https://picsum.photos/seed/p2/600/400" alt="Flyer"/><p>Campaña impresa de promoción.</p></div>
+    <div class="card"><img src="https://picsum.photos/seed/p3/600/400" alt="Social"/><p>Contenido gráfico para redes sociales.</p></div>
+  </div>
+</section>
+
+<section id="contacto" class="container">
+  <h2>Solicita información</h2>
+  <form action="https://formspree.io/f/REEMPLAZA_CON_TU_ID" method="POST" class="card">
+    <label>Nombre<br><input name="nombre" required style="width:100%;padding:10px"></label><br><br>
+    <label>Email<br><input type="email" name="email" required style="width:100%;padding:10px"></label><br><br>
+    <label>¿Qué necesitas mejorar?<br><textarea name="mensaje" rows="5" required style="width:100%;padding:10px"></textarea></label><br><br>
+    <button class="btn" type="submit">Enviar</button>
+  </form>
+  <p>O escríbeme por WhatsApp para respuesta inmediata.</p>
+</section>
+
+<a class="btn whatsapp" href="https://wa.me/525591010501?text=Hola%20quiero%20una%20asesor%C3%ADa" target="_blank">WhatsApp</a>
+
+<footer>© 2026 SEI Connect México</footer>
+</body>
+</html>
